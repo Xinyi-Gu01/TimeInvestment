@@ -12,7 +12,7 @@ if isempty(fieldnames(S))
     % Sound & Reward
     S.GUI.SoundAttenuation_dB = 0;
     S.GUI.RewardVolume = 30;        % uL
-    S.GUI.SoundDuration = 0.285;    % s
+    S.GUI.SoundDuration = 0.385;    % s
     
     % Center Fixation & Choice Timing
     S.GUI.CueDelay = 0.1;           % s (100 ms wait before sound)
