@@ -4,8 +4,8 @@ function Waveform = GenerateCategoricalCloud(sf, Duration, HighToneProb)
     % HighToneProb: Proportion of pips that will be sampled from the High Band (0.0 to 1.0)
     
     % 1. Define distinct frequency bands
-    lowMin = 2000;  lowMax = 4000;
-    highMin = 8000; highMax = 16000;
+    lowMin = 2000;  lowMax = 3364;
+    highMin = 9514; highMax = 16000;
 
     lowPool  = logspace(log10(lowMin),  log10(lowMax),  6);
     highPool = logspace(log10(highMin), log10(highMax), 6);
