@@ -19,7 +19,7 @@ if isempty(fieldnames(S))
     
     S.GUI.ResponseTime = 5; % s 
     S.GUI.OutcomeDelay = 0.2;
-    S.GUI.ErrorDelay = 2; % s (Timeout for wrong port choice)
+    S.GUI.ErrorDelay = 5; % s (Timeout for wrong port choice)
     S.GUI.EarlyWithdrawalDelay = 5; % s (Timeout for breaking fixation)
     
     % Beta Distribution Parameters for Difficulty Generation
